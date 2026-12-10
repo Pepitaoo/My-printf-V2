@@ -153,16 +153,16 @@ int my_printf(char *string, ...) {
 
 int main() {
 //    int selene = 42;
-    my_printf("char : %c\n", 'A');
-//    my_printf("char_star : %s\n", "graouuh");
-  //  my_printf("null : %s\n", (char *)NULL);
-    //my_printf("number : %d\n", selene);
-    //my_printf("zero : %d / neg : %d / min : %d\n", 0, -42, -2147483648);
-    //my_printf("posipi : %u\n", selene);
-    //my_printf("octal : %o\n", selene);
-    //my_printf("hexa : %x\n", selene);
-    //my_printf("hexa neg : %x\n", -1);
-    //my_printf("void_star : %p\n", &selene);
-    //my_printf("pourcent : 100%%\n");
+//    my_printf("char : %c\n", 'A');
+//   my_printf("char_star : %s\n", "graouuh");
+//    my_printf("null : %s\n", (char *)NULL);
+//    my_printf("number : %d\n", selene);
+//    my_printf("zero : %d / neg : %d / min : %d\n", 0, -42, -2147483648);
+//    my_printf("posipi : %u\n", selene);
+//    my_printf("octal : %o\n", selene);
+//    my_printf("hexa : %x\n", selene);
+//    my_printf("hexa neg : %x\n", -1);
+//    my_printf("void_star : %p\n", &selene);
+//    my_printf("pourcent : 100%%\n");
     return 0;
 }
